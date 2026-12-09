@@ -9,7 +9,7 @@
 
 The relations describe the discord between Cardinal Mazarin and the Grand Master of Artillery, Marshal de La Meilleraye, during the siege of Bordeaux, including disputes over funding, command and supplies. The letters are attributed to Jean-Baptiste Colbert writing to Michel Le Tellier; attribution is not independently proven by the decipherment alone.
 
-**Zenodo DOI:** pending.
+**Zenodo DOI:** [10.5281/zenodo.24999569](https://doi.org/10.5281/zenodo.24999569) (all versions; v1.0.0 is [10.5281/zenodo.24999570](https://doi.org/10.5281/zenodo.24999570)).
 
 ## Manuscripts and texts
 
